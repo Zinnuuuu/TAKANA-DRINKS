@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="icon" href="../assets/images/icons/estrella.ico" type="image/x-icon">
+
+    <title>TAKANA - Comprobante</title>
+</head>
+<body>
+    <header>
+        <img id="logo-header" src="../assets/images/logo/takana.png" alt="Logo TAKANA DRINKS">
+        <nav id="lista-opciones">
+            <ul>
+                <a href="../index.html">Inicio</a>
+                <a href="productos.html">Productos</a>
+                <a href="carrito.html">Carrito</a>
+            </ul>
+        </nav>
+        <div class="boton-tema">
+            <label class="switch-label">
+                <input type="checkbox" class="checkbox">
+                <span class="slider"></span>
+            </label>
+        </div>
+        <button class="btn-terciario btn-admin" onclick="window.location.href='http://localhost:3000/login'">Admin</button>
+    </header>
+
+    <main>
+        <section class="seccion-ticket">
+            <h2 class="titulo-ticket">Comprobante</h2>
+
+            <div class="informacion-compra">
+                <ul class="informacion-cliente">
+                    <li><p> TAKANA DRINKS</p><p id="nombre-cliente"></p></li>
+                    <li><p id="fecha-compra"></p><p id="hora-compra"></p></li>
+                </ul>
+            <ul id="lista-ticket"></ul>
+            
+            <div class="resumen-ticket">
+                    <p id="total-ticket">Total: $0</p>
+                </div>
+            </div>
+            <div class="botones-ticket">
+                <button class="btn-secundario" id="btn-descargar-pdf">Descargar PDF</button>
+                <button class="btn-primario" id="btn-finalizar">Finalizar</button>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 TAKANA DRINKS. Todos los derechos reservados.</p>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script type="module" src="../Js/pages/ticket.js"></script>
+</body>
+</html>

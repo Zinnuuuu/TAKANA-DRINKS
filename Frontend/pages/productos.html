@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="icon" href="../assets/images/icons/estrella.ico" type="image/x-icon">
+    <title>TAKANA - Productos</title>
+</head>
+<body>
+    <header>
+        <img id="logo-header" src="../assets/images/logo/takana.png" alt="Logo TAKANA DRINKS">
+        <nav id="lista-opciones">
+            <ul>
+                <a href="../index.html">Inicio</a>
+                <a href="productos.html">Productos</a>
+                <a href="carrito.html">Carrito</a>
+            </ul>
+        </nav>
+        <div class="boton-tema">
+            <label class="switch-label">
+                <input type="checkbox" class="checkbox">
+                <span class="slider"></span>
+            </label>
+        </div>
+        <button class="btn-terciario btn-admin" onclick="window.location.href='http://localhost:3000/login'">Admin</button>
+    </header>
+
+    <main>
+        <h2 class="separador">ELIGE CON QUE DISFRUTARAS ESTA NOCHE</h2>
+
+        <div class="categoria-productos">
+            <button class="btn-primario" id="btn-filtro-tragos">tragos</button>
+            <button class="btn-secundario" id="btn-filtro-extras">extras</button>
+        </div>
+
+        <section id="tragos">
+            <ul id="listado-tragos"></ul>
+        </section>
+
+        <section id="extras">
+            <ul id="listado-extras"></ul>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 TAKANA DRINKS. Todos los derechos reservados.</p>
+    </footer>
+    <script type="module" src="../Js/pages/productos.js"></script>
+</body>
+</html>
